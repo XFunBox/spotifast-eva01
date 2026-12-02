@@ -1,27 +1,27 @@
 {
-  "version": "0.17.2",
-  "source_commit": "aae7452b55a739a88f58b26e149bec8f3e52c556",
+  "version": "0.17.3",
+  "source_commit": "4510aef66627952600a66d7f80cf434c5ec329a8",
   "source_url": "https://github.com/crmne/spotifast",
   "downloads": {
     "linux-x86_64": {
-      "filename": "spotifast-0.17.2-x86_64.AppImage",
-      "url": "https://github.com/crmne/spotifast/releases/download/v0.17.2/spotifast-0.17.2-x86_64.AppImage",
-      "sha256": "6443f81c20ef8d5ec1aa3a83706d32dcc31d432c4489ecf1500c23eeae9f3d92"
+      "filename": "spotifast-0.17.3-x86_64.AppImage",
+      "url": "https://github.com/crmne/spotifast/releases/download/v0.17.3/spotifast-0.17.3-x86_64.AppImage",
+      "sha256": "a5df3f532c8105fb91ccc2f4ef3a9bb1558b876cab15aafd790e3783369fe43b"
     },
     "linux-aarch64": {
-      "filename": "spotifast-0.17.2-aarch64.AppImage",
-      "url": "https://github.com/crmne/spotifast/releases/download/v0.17.2/spotifast-0.17.2-aarch64.AppImage",
-      "sha256": "4db237497a09e3f4743593b2cd1bd9ccfa1d12bac6a5f9ed8eec1bfbbb2220a7"
+      "filename": "spotifast-0.17.3-aarch64.AppImage",
+      "url": "https://github.com/crmne/spotifast/releases/download/v0.17.3/spotifast-0.17.3-aarch64.AppImage",
+      "sha256": "debbaf50d29b3c058fa6f00e0945d652836d9855e8ff27a847c642d1257ac71a"
     },
     "windows-x86_64": {
-      "filename": "spotifast-v0.17.2-x86_64-pc-windows-msvc.zip",
-      "url": "https://github.com/crmne/spotifast/releases/download/v0.17.2/spotifast-v0.17.2-x86_64-pc-windows-msvc.zip",
-      "sha256": "6ad0d4db6f8d32df58a37219c606e766eb6580204cbf22a7c3c3d92a29e75a22"
+      "filename": "spotifast-v0.17.3-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/crmne/spotifast/releases/download/v0.17.3/spotifast-v0.17.3-x86_64-pc-windows-msvc.zip",
+      "sha256": "ae3a08533f90242441d0a922b9bdab42aab3a57bf2f65f314b577f3fbc1b381b"
     },
     "windows-aarch64": {
-      "filename": "spotifast-v0.17.2-aarch64-pc-windows-msvc.zip",
-      "url": "https://github.com/crmne/spotifast/releases/download/v0.17.2/spotifast-v0.17.2-aarch64-pc-windows-msvc.zip",
-      "sha256": "ba972ee18fbda34615f4b858f2998a4318ba339f2d74f6ad60e77caecec0dd66"
+      "filename": "spotifast-v0.17.3-aarch64-pc-windows-msvc.zip",
+      "url": "https://github.com/crmne/spotifast/releases/download/v0.17.3/spotifast-v0.17.3-aarch64-pc-windows-msvc.zip",
+      "sha256": "3804a2798e121a5ec414cc663d97128a4c90d83ca6be2677fafc0f44b0daea2a"
     }
   }
 }

@@ -42,3 +42,10 @@ Snapshot oficial completo de 444 archivos, contrastado por blobs y modos, del co
 Las ocho regresiones Linux y siete de Nightshift pasan. La instalación Linux aislada con ruta con espacios confirma `spotifast 0.17.2` y acceso desktop válido. La CI comprueba instalación y versión Linux/Windows; su resultado del commit se consulta en Actions. Sin compilación del motor Rust, audio autenticado Windows ni hardware ARM64.
 
 En KDE se comprobó 0.17.2 en AppImage y runtime, arranque, MPRIS y parser Nightshift; reproducción recuperada y recursos EVA idénticos. Se conservó la preferencia de actualizaciones automáticas desactivadas tras la migración del campo, que Spotifast activa por defecto.
+
+
+## Actualización 0.17.3 — 02/12/2026
+
+Los 449 archivos y modos de `upstream/` coinciden con el árbol oficial `4510aef66627952600a66d7f80cf434c5ec329a8`. Las cuatro descargas Linux/Windows se fijaron con los SHA-256 de GitHub, cotejados con checksums.txt.
+
+En KDE se comprobó la actualización del AppImage y del runtime de Nightshift. La pista avanzó por MPRIS con salida de audio en PipeWire, el parser de Nightshift leyó la pista en curso y Coucou volvió a seleccionar Spotifast. Se conservaron temas, skin y preferencias. La CI verifica la instalación y versión en Linux y Windows x86_64.
