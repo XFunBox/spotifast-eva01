@@ -49,3 +49,9 @@ En KDE se comprobó 0.17.2 en AppImage y runtime, arranque, MPRIS y parser Night
 Los 449 archivos y modos de `upstream/` coinciden con el árbol oficial `4510aef66627952600a66d7f80cf434c5ec329a8`. Las cuatro descargas Linux/Windows se fijaron con los SHA-256 de GitHub, cotejados con checksums.txt.
 
 En KDE se comprobó la actualización del AppImage y del runtime de Nightshift. La pista avanzó por MPRIS con salida de audio en PipeWire, el parser de Nightshift leyó la pista en curso y Coucou volvió a seleccionar Spotifast. Se conservaron temas, skin y preferencias. La CI verifica la instalación y versión en Linux y Windows x86_64.
+
+## Actualización 0.18.0 — 23/12/2026
+
+Los 465 archivos y modos de `upstream/` coinciden con el árbol oficial `fbda30df6d7420b8bb07d1541c69455cc2005bdd`. El manifiesto fija las cuatro descargas Linux y Windows con sumas cotejadas entre `checksums.txt` y la API de GitHub.
+
+Pasaron las 15 pruebas locales de instalación, restauración y Nightshift. Un perfil Linux aislado con espacios en la ruta confirmó la instalación del tema y la skin, la validez del acceso de escritorio y el arranque del binario oficial x86_64 con `--version`.
